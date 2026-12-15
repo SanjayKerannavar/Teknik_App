@@ -1,0 +1,12 @@
+<svg xmlns="http://w3.org" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#012a4a"/>
+      <stop offset="100%" stop-color="#2c7da0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="210" r="96" fill="rgba(255,255,255,0.12)"/>
+  <path d="M276 128L192 252h68l-20 132 88-132h-68z" fill="#a9d6e5"/>
+  <text x="256" y="438" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="54" fill="#ffffff" letter-spacing="4">TEKNIK</text>
+</svg>
