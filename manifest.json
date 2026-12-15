@@ -1,0 +1,16 @@
+{
+  "name": "Teknik Automation & Controls",
+  "short_name": "Teknik App",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#012a4a",
+  "theme_color": "#012a4a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
