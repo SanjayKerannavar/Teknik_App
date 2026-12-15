@@ -1,1 +1,1 @@
-# Teknik_App
+# Teknik
